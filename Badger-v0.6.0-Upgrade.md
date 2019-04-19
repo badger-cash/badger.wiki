@@ -13,8 +13,26 @@ We realize this is inconvenient. The benefits of upgrading how we handle account
 
 ## I've already yet upgraded and I have a non primary account
 
+## Technical Details
+
+We store all utxo for BCH and SLP on `m/44'/145'/0'/0/0`. From the mnemonic we derive the HDNode at that path and display both the cashAddress and slpAddress.
+
+SLP recently got the `245` derivation reserved in BIP44. Since our intention is for Badger to be fully HD, we're working on a change to send all slp change to the `245` slp address. We're also going to start displaying the `245` slp address for receiving tokens. We'll continue to check if a user has any token balance on `145`, so that no existing integrations break, but we'll start displaying and using as change the `245` slp address.
+
+Going forward our intention is to have Badger be fully HD per the BIP44 spec. We're going to use the following BCH and SLP derivation paths. In the following examples n would be incrementing to create a new address for each transaction.
+
+BCH
+
+* External addresses: `m/44'/145'/0'/0/n`
+* Internal addresses: `m/44'/145'/0'/1/n`
+
+SLP
+
+* External addresses: `m/44'/245'/0'/0/n`
+* Internal addresses: `m/44'/245'/0'/1/n`
+
 ## Getting Started
 
 ### Download
 
-You can find [builds for Chrome, Firefox, Edge and Opera](https://github.com/Bitcoin-com/badger/releases/tag/0.5.1).
+You can find Badger v0.5.1 [builds for Chrome, Firefox, Edge and Opera](https://github.com/Bitcoin-com/badger/releases/tag/0.5.1).
