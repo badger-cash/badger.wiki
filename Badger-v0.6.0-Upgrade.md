@@ -1,3 +1,4 @@
+
 ## TLDR
 
 In order to take Badger to a new level we're changing how we handle accounts and tokens. Existing non primary accounts, also called secondary accounts, are no longer supported in Badger v0.6.0. If you have BCH or tokens on a non-primary Badger account please consolidate those funds to your primary account before upgrading. After upgrading you can create new non-primary accounts and send your funds back.
@@ -89,7 +90,7 @@ After creating the first non-primary account notice the cashAddress and slpAddre
 
 You need to uninstall the latest version of Badger and re-install Badger v0.5.1. You can find Badger v0.5.1 [builds for Chrome, Firefox, Edge and Opera](https://github.com/Bitcoin-com/badger/releases/tag/0.5.1). In this tutorial we'll show how to install on Chrome but the steps are similar for Firefox, Edge and Opera.
 
-First load the following URL in Chrome: `chrome://extensions/`.
+First load the following URL in Chrome: [chrome://extensions/](chrome://extensions/).
 
 ## Technical Details
 
