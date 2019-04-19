@@ -33,6 +33,10 @@ Confirm the last 4 digits of the simpleledger address are the same as from step 
 
 ![](https://i.imgur.com/oPYUBIb.png)
 
+You should see your tokens disappear from your non-primary account. Using the dropdown menu next switch back to your primary account to confirm the tokens arrived.
+
+![](https://i.imgur.com/YYfb3Vk.png)
+
 ## I've already yet upgraded and I have a non primary account
 
 ## Technical Details
