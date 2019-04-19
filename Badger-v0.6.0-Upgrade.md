@@ -1,3 +1,4 @@
+
 ## TLDR
 
 In order to take Badger to a new level we're changing how we handle accounts and tokens. Existing non primary accounts are no longer supported in Badger v0.6.0 and before. If you have BCH or tokens on a non-primary Badger account please consolidate those funds to your primary account before upgrading. After upgrading you can create new non-primary accounts and send your funds back.
@@ -44,6 +45,14 @@ Once back on your primary account confirm the tokens arrived from the previous s
 After switching to your non-primary account confirm BCH is selected and click 'Send'
 
 ![](https://i.imgur.com/qqIiGBj.png)
+
+First paste the cashAddress of your primary account in to the 'To' field. Next type in the amount. You want to send your total amount minus 0.00000350 BCH to handle any fees. Last click 'Next'
+
+![](https://i.imgur.com/8dn4GiG.png)
+
+On the confirmation screen first confirm the BCH is going to account 1. Then confirm it's the correct amount and click 'Confirm' to send the BCH to your primary account.
+
+![](https://i.imgur.com/TPzLuSJ.png)
 
 ## I've already yet upgraded and I have a non primary account
 
