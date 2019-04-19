@@ -29,6 +29,10 @@ Paste the simpleledger address from step 1 in to the 'To' field. Next type in th
 
 ![](https://i.imgur.com/m1y12T4.png)
 
+Confirm the last 4 digits of the simpleledger address are the same as from step 1. Also confirm the correct amount of tokens are being sent. Finally click the 'Confirm' button to send the tokens.
+
+![](https://i.imgur.com/oPYUBIb.png)
+
 ## I've already yet upgraded and I have a non primary account
 
 ## Technical Details
