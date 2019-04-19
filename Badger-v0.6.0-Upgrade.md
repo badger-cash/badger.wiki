@@ -1,4 +1,3 @@
-
 ## TLDR
 
 In order to take Badger to a new level we're changing how we handle accounts and tokens. Existing non primary accounts, also called secondary accounts, are no longer supported in Badger v0.6.0. If you have BCH or tokens on a non-primary Badger account please consolidate those funds to your primary account before upgrading. After upgrading you can create new non-primary accounts and send your funds back.
@@ -74,7 +73,13 @@ If you have already upgraded before consolidating secondary accounts and now you
 
 First thing to notice after upgrading to Badger v0.6.0 is the `bitcoincash` and `simpleledger` addresses are no longer from the same HD Node. You can note that the first few characters after the prefix are no longer the same. This is because we are now deriving BCH addresses from the `145` path and token addresses from the `245` path&mdash;more technical info below.
 
+From the drop down menu located at the top right click 'Create Account'
+
 ![](https://i.imgur.com/Z7CkfBt.png)
+
+This will open the New Account page. Here leave the name as 'Account 2' and click 'Create'
+
+![](https://i.imgur.com/hRL0EIW.png)
 
 ## Technical Details
 
