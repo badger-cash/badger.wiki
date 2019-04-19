@@ -25,6 +25,10 @@ Once in Account 2 select $SPICE tokens and click 'Send'
 
 ![](https://i.imgur.com/GfC5smL.png)
 
+Paste the simpleledger address from step 1 in to the 'To' field. Next type in the total amount of tokens that you wish to send in to the 'Amount' field.
+
+![](https://i.imgur.com/m1y12T4.png)
+
 ## I've already yet upgraded and I have a non primary account
 
 ## Technical Details
