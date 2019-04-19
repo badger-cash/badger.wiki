@@ -27,7 +27,7 @@ First thing to do is consolidate your tokens to primary account. For that you wa
 
 ![](https://i.imgur.com/4CA2PFj.png)
 
-Next use the drop down menu
+Next use the drop down menu and select Account 2.
 
 ![](https://i.imgur.com/8YM73Vb.png)
 
