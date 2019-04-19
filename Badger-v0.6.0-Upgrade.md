@@ -54,6 +54,10 @@ On the confirmation screen first confirm the BCH is going to account 1. Then con
 
 ![](https://i.imgur.com/TPzLuSJ.png)
 
+You should now have your tokens and BCH consolidated on your primary account. Repeat the above steps for any other non-primary accounts which you need to consolidate.
+
+![](https://i.imgur.com/gb6cLh7.png)
+
 ## I've already yet upgraded and I have a non primary account
 
 ## Technical Details
