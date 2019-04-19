@@ -1,7 +1,8 @@
-
-### TLDR
+## TLDR
 
 In order to take Badger to a new level we're changing how we handle accounts and tokens. Existing non primary accounts are no longer supported in Badger v0.6.0 and before. If you have BCH or tokens on a non-primary Badger account please consolidate those funds to your primary account before upgrading. After upgrading you can create new non-primary accounts and send your funds back.
+
+## Introduction
 
 We realize this is inconvenient. The benefits of upgrading how we handle accounts/tokens include:
 
@@ -16,8 +17,13 @@ First thing to do is consolidate your tokens to primary account. For that you wa
 
 ![](https://i.imgur.com/4CA2PFj.png)
 
-Next use the drop down menu 
+Next use the drop down menu
+
 ![](https://i.imgur.com/8YM73Vb.png)
+
+Once in Account 2 select $SPICE tokens
+
+![](https://i.imgur.com/x7GUMlU.png)
 
 ## I've already yet upgraded and I have a non primary account
 
