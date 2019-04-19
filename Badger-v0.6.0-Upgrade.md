@@ -1,4 +1,3 @@
-
 ## TLDR
 
 In order to take Badger to a new level we're changing how we handle accounts and tokens. Existing non primary accounts are no longer supported in Badger v0.6.0 and before. If you have BCH or tokens on a non-primary Badger account please consolidate those funds to your primary account before upgrading. After upgrading you can create new non-primary accounts and send your funds back.
@@ -37,6 +36,10 @@ Confirm the last 4 digits of the simpleledger address are the same as from step 
 You should see your tokens disappear from your non-primary account. Using the dropdown menu next switch back to your primary account to confirm the tokens arrived.
 
 ![](https://i.imgur.com/YYfb3Vk.png)
+
+Once back on your primary account confirm the tokens arrived from the previous step. Next click your cashAddress to copy it to your clipboard and then via the dropdown menu switch back to a non primary account which has BCH.
+
+![](https://i.imgur.com/IYbiJ3R.png)
 
 ## I've already yet upgraded and I have a non primary account
 
