@@ -81,6 +81,10 @@ This will open the New Account page. Here leave the name as 'Account 2' and clic
 
 ![](https://i.imgur.com/hRL0EIW.png)
 
+After creating the first non-primary account notice the cashAddress and slpAddress aren't the same as your first secondary account before upgrading Badger. Also notice that you don't have any token or BCH balances.
+
+![](https://i.imgur.com/9Km53Ji.png)
+
 ## Technical Details
 
 Currently we store all utxo for BCH and SLP on `m/44'/145'/0'/0/0`. From the mnemonic we derive the HDNode at that path and display both the cashAddress and slpAddress.
