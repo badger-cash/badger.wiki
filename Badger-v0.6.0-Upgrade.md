@@ -41,6 +41,10 @@ Once back on your primary account confirm the tokens arrived from the previous s
 
 ![](https://i.imgur.com/IYbiJ3R.png)
 
+After switching to your non-primary account confirm BCH is selected and click 'Send'
+
+![](https://i.imgur.com/qqIiGBj.png)
+
 ## I've already yet upgraded and I have a non primary account
 
 ## Technical Details
