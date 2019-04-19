@@ -1,4 +1,3 @@
-
 ## TLDR
 
 In order to take Badger to a new level we're changing how we handle accounts and tokens. Existing non primary accounts, also called secondary accounts, are no longer supported in Badger v0.6.0. If you have BCH or tokens on a non-primary Badger account please consolidate those funds to your primary account before upgrading. After upgrading you can create new non-primary accounts and send your funds back.
@@ -101,6 +100,9 @@ At the top part of the browser tab confirm that 'Developer Mode' is toggled on.
 Next download Badger v0.5.1 [for Chrome, Firefox, Edge or Opera](https://github.com/Bitcoin-com/badger/releases/tag/0.5.1). In this demo we're using Chrome. Once downloaded click 'Load Unpacked' and select the recently downloaded Badger directory.
 
 ![](https://i.imgur.com/dzogmzF.png)
+
+Now that you've downgraded to the recent build of Badger follow the steps [I haven't yet upgraded and I have a non primary account
+](https://github.com/Bitcoin-com/badger/wiki/Badger-v0.6.0-Upgrade#i-havent-yet-upgraded-and-i-have-a-non-primary-account).
 
 ## Technical Details
 
