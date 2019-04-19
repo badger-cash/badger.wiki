@@ -31,7 +31,7 @@ Next use the drop down menu and select the secondary account which you want to c
 
 ![](https://i.imgur.com/8YM73Vb.png)
 
-Once in Account 2 select $SPICE tokens and click 'Send'
+Once in your secondary account select the token which you want to consolidate and click 'Send.' In this example it's `$SPICE` tokens
 
 ![](https://i.imgur.com/GfC5smL.png)
 
