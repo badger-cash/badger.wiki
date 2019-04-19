@@ -23,15 +23,19 @@ Due to a change we're making in the underlying hdpaths any secondary accounts wi
 
 ## I haven't yet upgraded and I have a non primary account
 
+### Copy Simple Token Address
+
 First thing to do is consolidate your tokens to primary account. For that you want to sign in to Badger and click your simpleledger address to copy it to your clipboard.
 
 ![](https://i.imgur.com/4CA2PFj.png)
+
+### Switch to secondary account
 
 Next use the drop down menu and select the secondary account which you want to consolidate. In this example it's called 'Account 2'
 
 ![](https://i.imgur.com/8YM73Vb.png)
 
-Once in your secondary account select the token which you want to consolidate and click 'Send.' In this example it's `$SPICE` tokens
+Once in your secondary account select the token which you want to consolidate and click 'Send.' In this example it's $SPICE tokens
 
 ![](https://i.imgur.com/GfC5smL.png)
 
