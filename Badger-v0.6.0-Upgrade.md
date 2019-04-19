@@ -35,13 +35,19 @@ Next use the drop down menu and select the secondary account which you want to c
 
 ![](https://i.imgur.com/8YM73Vb.png)
 
+### Choose Token
+
 Once in your secondary account select the token which you want to consolidate and click 'Send.' In this example it's $SPICE tokens
 
 ![](https://i.imgur.com/GfC5smL.png)
 
+### Fill out form
+
 Paste the simpleledger address from step 1 in to the 'To' field. Next type in the total amount of tokens that you wish to send in to the 'Amount' field.
 
 ![](https://i.imgur.com/m1y12T4.png)
+
+### Confirm input values
 
 Confirm the last 4 digits of the simpleledger address are the same as from step 1. Also confirm the correct amount of tokens are being sent. Finally click the 'Confirm' button to send the tokens.
 
