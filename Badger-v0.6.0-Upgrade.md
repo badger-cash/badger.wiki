@@ -71,6 +71,10 @@ You should now have your tokens and BCH consolidated on your primary account. Re
 
 If you have already upgraded before consolidating secondary accounts and now you're no longer seeing funds in your secondary accounts don't worry, your funds aren't lost! This section will show you how to install the previous build of Badger to consolidate funds.
 
+First thing to notice after upgrading to Badger v0.6.0 is the `bitcoincash` and `simpleledger` addresses are no longer from the same HD Node. You can note that the first few characters after the prefix are no longer the same. This is because we are now deriving BCH addresses from the `145` path and token addresses from the `245` path&mdash;more technical info below.
+
+![](https://i.imgur.com/hPtZ5Vo.png)
+
 ## Technical Details
 
 Currently we store all utxo for BCH and SLP on `m/44'/145'/0'/0/0`. From the mnemonic we derive the HDNode at that path and display both the cashAddress and slpAddress.
