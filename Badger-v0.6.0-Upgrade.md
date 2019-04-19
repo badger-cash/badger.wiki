@@ -27,7 +27,7 @@ First thing to do is consolidate your tokens to primary account. For that you wa
 
 ![](https://i.imgur.com/4CA2PFj.png)
 
-Next use the drop down menu and select Account 2.
+Next use the drop down menu and select the secondary account which you want to consolidate. In this example it's called 'Account 2'
 
 ![](https://i.imgur.com/8YM73Vb.png)
 
@@ -55,7 +55,7 @@ After switching to your non-primary account confirm BCH is selected and click 'S
 
 ![](https://i.imgur.com/qqIiGBj.png)
 
-First paste the cashAddress of your primary account in to the 'To' field. Next type in the amount. You want to send your total amount minus 0.00000350 BCH to handle any fees. Last click 'Next'
+First paste the cashAddress of your primary account in to the 'To' field. Next type in the amount. You want to send your total amount minus 0.00000500 BCH to handle any fees. Last click 'Next'
 
 ![](https://i.imgur.com/8dn4GiG.png)
 
