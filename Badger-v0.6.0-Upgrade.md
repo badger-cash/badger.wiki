@@ -85,6 +85,12 @@ After creating the first non-primary account notice the cashAddress and slpAddre
 
 ![](https://i.imgur.com/9Km53Ji.png)
 
+### Install Badger v0.5.1
+
+You need to uninstall the latest version of Badger and re-install Badger v0.5.1. You can find Badger v0.5.1 [builds for Chrome, Firefox, Edge and Opera](https://github.com/Bitcoin-com/badger/releases/tag/0.5.1). In this tutorial we'll show how to install on Chrome but the steps are similar for Firefox, Edge and Opera.
+
+First load the following URL in Chrome: `chrome://extensions/`.
+
 ## Technical Details
 
 Currently we store all utxo for BCH and SLP on `m/44'/145'/0'/0/0`. From the mnemonic we derive the HDNode at that path and display both the cashAddress and slpAddress.
