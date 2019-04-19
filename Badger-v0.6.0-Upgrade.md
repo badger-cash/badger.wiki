@@ -1,6 +1,6 @@
 ## TLDR
 
-In order to take Badger to a new level we're changing how we handle accounts and tokens. Existing non primary accounts are no longer supported in Badger v0.6.0 and before. If you have BCH or tokens on a non-primary Badger account please consolidate those funds to your primary account before upgrading. After upgrading you can create new non-primary accounts and send your funds back.
+In order to take Badger to a new level we're changing how we handle accounts and tokens. Existing non primary accounts, also called secondary accounts, are no longer supported in Badger v0.6.0 and before. If you have BCH or tokens on a non-primary Badger account please consolidate those funds to your primary account before upgrading. After upgrading you can create new non-primary accounts and send your funds back.
 
 ## Introduction
 
