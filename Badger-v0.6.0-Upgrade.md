@@ -43,7 +43,7 @@ Once in your secondary account select the token which you want to consolidate an
 
 ### Fill out form
 
-Paste the simpleledger address from step 1 in to the 'To' field. Next type in the total amount of tokens that you wish to send in to the 'Amount' field.
+Paste the simpleledger address from step 1 in to the 'To' field. Next type in the total amount of tokens that you wish to send in to the 'Amount' field and click 'Next'
 
 ![](https://i.imgur.com/m1y12T4.png)
 
