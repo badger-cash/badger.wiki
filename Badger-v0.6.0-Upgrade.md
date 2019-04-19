@@ -15,7 +15,7 @@ The Badger ecosystem is growing very quickly. Daily we're seeing new Badger Butt
 
 ## What is a non-primary Badger Account?
 
-When you first create Badger it loads with your primary account. You can create secondary, or non-primary, accounts via the dropdown menu at the top right.
+When you first create Badger it loads with your primary account. You can create secondary, or non-primary, accounts via the dropdown menu at the top right. Secondary accounts are any account other than 'Account 1'
 
 ![](https://i.imgur.com/C8Oinde.png)
 
