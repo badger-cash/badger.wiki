@@ -90,7 +90,17 @@ After creating the first non-primary account notice the cashAddress and slpAddre
 
 You need to uninstall the latest version of Badger and re-install Badger v0.5.1. You can find Badger v0.5.1 [builds for Chrome, Firefox, Edge and Opera](https://github.com/Bitcoin-com/badger/releases/tag/0.5.1). In this tutorial we'll show how to install on Chrome but the steps are similar for Firefox, Edge and Opera.
 
-First load the following URL in Chrome: [chrome://extensions/](chrome://extensions/).
+First load the following URL in Chrome: `chrome://extensions/`. Find 'Badger Wallet' v0.6.0 and click 'Remove.' Make sure you have your mnemonic backed up before removing Badger.
+
+![](https://i.imgur.com/NRok4IB.png)
+
+At the top part of the browser tab confirm that 'Developer Mode' is toggled on.
+
+![](https://i.imgur.com/FiW5i3X.png)
+
+Next download Badger v0.5.1 [for Chrome, Firefox, Edge or Opera](https://github.com/Bitcoin-com/badger/releases/tag/0.5.1). In this demo we're using Chrome. Once downloaded click 'Load Unpacked' and select the recently downloaded Badger directory.
+
+![](https://i.imgur.com/dzogmzF.png)
 
 ## Technical Details
 
