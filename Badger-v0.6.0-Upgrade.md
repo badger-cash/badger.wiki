@@ -53,25 +53,37 @@ Confirm the last 4 digits of the simpleledger address are the same as from step 
 
 ![](https://i.imgur.com/oPYUBIb.png)
 
+### Switch to primary account
+
 You should see your tokens disappear from your non-primary account. Using the dropdown menu next switch back to your primary account to confirm the tokens arrived.
 
 ![](https://i.imgur.com/YYfb3Vk.png)
+
+### Switch to secondary account
 
 Once back on your primary account confirm the tokens arrived from the previous step. Next click your cashAddress to copy it to your clipboard and then via the dropdown menu switch back to a non primary account which has BCH.
 
 ![](https://i.imgur.com/IYbiJ3R.png)
 
+### Consolidate BCH
+
 After switching to your non-primary account confirm BCH is selected and click 'Send'
 
 ![](https://i.imgur.com/qqIiGBj.png)
+
+### Fill out form
 
 First paste the cashAddress of your primary account in to the 'To' field. Next type in the amount. You want to send your total amount minus 0.00000500 BCH to handle any fees. Last click 'Next'
 
 ![](https://i.imgur.com/8dn4GiG.png)
 
+### Confirm input values
+
 On the confirmation screen first confirm the BCH is going to account 1. Then confirm it's the correct amount and click 'Confirm' to send the BCH to your primary account.
 
 ![](https://i.imgur.com/TPzLuSJ.png)
+
+### Success
 
 You should now have your tokens and BCH consolidated on your primary account. Repeat the above steps for any other non-primary accounts which you need to consolidate.
 
