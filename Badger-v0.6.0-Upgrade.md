@@ -91,5 +91,4 @@ You can find Badger v0.5.1 [builds for Chrome, Firefox, Edge and Opera](https://
 
 ## Summary
 
-[Discord](http://geni.us/CashDev)
-[Telegram](https://t.me/joinchat/IoTQ_hGflnfwd3YJSF8cRQ)
+The Badger ecosystem is growing quickly. Migrating our HD paths, though inconvenient, is something which we need to do in order to enable many more great features including the launch of Badger Mobile. If you have any questions please join our [Discord](http://geni.us/CashDev) or [Telegram](https://t.me/joinchat/IoTQ_hGflnfwd3YJSF8cRQ) channels where we have hundreds of developers chatting around-the-clock.
