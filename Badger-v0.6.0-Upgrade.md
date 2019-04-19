@@ -21,9 +21,9 @@ Next use the drop down menu
 
 ![](https://i.imgur.com/8YM73Vb.png)
 
-Once in Account 2 select $SPICE tokens
+Once in Account 2 select $SPICE tokens and click 'Send'
 
-![](https://i.imgur.com/x7GUMlU.png)
+![](https://i.imgur.com/GfC5smL.png)
 
 ## I've already yet upgraded and I have a non primary account
 
