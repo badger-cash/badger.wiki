@@ -19,6 +19,8 @@ When you first create Badger it loads with your primary account. You can create 
 
 ![](https://i.imgur.com/C8Oinde.png)
 
+Due to a change we're making in the underlying hdpaths any secondary accounts will point to different addresses after you upgrade. No funds will be lost but they won't show up in Badger. To resolve that issue you need to consolidate your secondary accounts into your primary Badger account.
+
 ## I haven't yet upgraded and I have a non primary account
 
 First thing to do is consolidate your tokens to primary account. For that you want to sign in to Badger and click your simpleledger address to copy it to your clipboard.
