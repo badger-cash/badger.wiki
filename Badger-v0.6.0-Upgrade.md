@@ -11,7 +11,7 @@ We realize this is inconvenient. The benefits of upgrading how we handle account
 
 ## I haven't yet upgraded and I have a non primary account
 
-![](https://imgur.com/a/PiSWONs)
+![](https://i.imgur.com/X6ZT24t.png)
 
 ## I've already yet upgraded and I have a non primary account
 
