@@ -67,7 +67,9 @@ You should now have your tokens and BCH consolidated on your primary account. Re
 
 ![](https://i.imgur.com/gb6cLh7.png)
 
-## I've already yet upgraded and I have a non primary account
+## I've already upgraded and I have a non primary account
+
+If you have already upgraded before consolidating secondary accounts and now you're no longer seeing funds in your secondary accounts don't worry, your funds aren't lost! This section will show you how to install the previous build of Badger to consolidate funds.
 
 ## Technical Details
 
