@@ -4,6 +4,7 @@ List of sites and apps which use Badger button.
 * [Sideshift AI](https://sideshift.ai/)
 * [nakamotogame](https://nakamotogame.com/)
 * [fundbitcoin.cash](https://fundbitcoin.cash/)
+* [potodds](https://potodds.cash/)
 
 ## CashId Integration
 
